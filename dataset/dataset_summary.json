@@ -1,8 +1,8 @@
 {
  "zone_series": {
-  "rows": 104607,
+  "rows": 104781,
   "start_utc": "2014-12-31 23:00:00+00:00",
-  "end_utc": "2026-12-07 13:00:00+00:00",
+  "end_utc": "2026-12-14 19:00:00+00:00",
   "columns": [
    "load_actual_mw",
    "load_forecast_mw",
@@ -25,7 +25,7 @@
   ],
   "production_type_renames_merged": {
    "Hydro Run-of-river and pondage -> Hydro Run-of-river and poundage": {
-    "hours": 2770
+    "hours": 2944
    }
   },
   "generation_outliers_set_nan": {
@@ -41,7 +41,7 @@
   "load_zero_hours_set_nan": 1231,
   "load_spikes_set_nan": {
    "count": 2,
-   "threshold_mw": 4290.7
+   "threshold_mw": 4290.6
   }
  },
  "graph": {
